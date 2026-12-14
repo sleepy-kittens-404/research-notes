@@ -1,4 +1,3 @@
-# SAMI: SESSION 5 NOTES
 # PAPER : ON LARGE-BATCH TRAINING FOR DEEP LEARNING: GENERALIZATION GAP AND SHARP MINIMA
 ### Main Idea:
 During this era, a lot of work was being done in order to find the reason for generalization in neural networks. So in this paper researchers explored the impact of optimizer techniques on generalization.  
